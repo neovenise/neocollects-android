@@ -1,3 +1,18 @@
 <resources>
-    <string name="app_name">neocollects</string>
+    <string name="app_name" translatable="false">neocollects</string>
+
+    <string name="tab_collection">Collection</string>
+    <string name="tab_catalogue">Catalog</string>
+    <string name="tab_scanner">Scanner</string>
+    <string name="tab_search">Search</string>
+
+    <string name="title_collection">My collection</string>
+    <string name="title_profile">Profile</string>
+
+    <plurals name="card_count">
+        <item quantity="one">%d card</item>
+        <item quantity="other">%d cards</item>
+    </plurals>
+    <string name="coming_soon">Coming soon</string>
+    <string name="back">Back</string>
 </resources>

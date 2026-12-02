@@ -1,0 +1,17 @@
+<resources>
+    <string name="tab_collection">Collection</string>
+    <string name="tab_catalogue">Catalogue</string>
+    <string name="tab_scanner">Scanner</string>
+    <string name="tab_search">Recherche</string>
+
+    <string name="title_collection">Ma collection</string>
+    <string name="title_profile">Profil</string>
+
+    <!-- In French, "one" also covers 0: "0 carte", "1 carte", "2 cartes". -->
+    <plurals name="card_count">
+        <item quantity="one">%d carte</item>
+        <item quantity="other">%d cartes</item>
+    </plurals>
+    <string name="coming_soon">Bientôt disponible</string>
+    <string name="back">Retour</string>
+</resources>
